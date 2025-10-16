@@ -1,0 +1,8 @@
+# dependencies
+/node_modules
+
+#envvar file
+.env
+
+# compiled output
+/dist
